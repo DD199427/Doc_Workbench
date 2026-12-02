@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+*.log
+.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/data/*.sqlite
+backend/data/*.sqlite-journal
+.DS_Store
