@@ -1,0 +1,10 @@
+LOAN APPLICATION FORM (SYNTHETIC — NOT A REAL RECORD)
+
+Applicant Name: Jordan A. Mitchell
+Date of Birth: 1990-03-14
+Address: 42 Riverside Lane, Springfield, ST 10001
+Email: jordan.mitchell@example-synthetic.com
+Licence Number: DL-885421
+Requested Amount: $45,000.00
+Date of Application: 2026-01-12
+Purpose of Loan: Small business equipment purchase

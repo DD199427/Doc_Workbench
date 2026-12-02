@@ -1,0 +1,9 @@
+COMPANY FINANCIAL SUMMARY — ACME WIDGETS LTD (SYNTHETIC — NOT REAL FINANCIAL DATA)
+
+Company Name: Acme Widgets Ltd
+Reporting Period: FY2025
+Total Revenue: $1,250,000.00
+Net Income: $180,000.00
+Total Assets: $2,400,000.00
+Total Liabilities: $900,000.00
+Registered Address: 100 Industrial Way, Metro City, MC 20001
